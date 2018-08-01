@@ -1,0 +1,1 @@
+Here is where we will document our frontend. Ideally, someone familiar with frontend development can go through this page and gather a clear high-level understanding of our UI.
