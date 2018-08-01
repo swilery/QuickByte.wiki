@@ -12,3 +12,4 @@ Here is where we will document our pipeline setup. Ideally, someone with no DevO
 
 # Maven
 
+# Angular
