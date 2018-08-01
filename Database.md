@@ -2,6 +2,6 @@ Here is where we will document our database and DAOs. Ideally, someone who is fa
 
 # Hibernate
 
-# POs
+# Persistent Objects (POs)
 
-# DAOs
+# Data Access Objects (DAOs)
