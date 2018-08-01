@@ -1,0 +1,1 @@
+Here is where we will document our tests. There is no need to list everything here but we should have a breakdown of the different type of tests we have, the number of tests, and (hopefully) test coverage. Ideally, a software team should be able to view this page and have confidence in the code base they have inherited.
