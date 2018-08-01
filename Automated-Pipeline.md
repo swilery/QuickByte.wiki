@@ -8,3 +8,7 @@ Here is where we will document our pipeline setup. Ideally, someone with no DevO
 
 # Simple Storage Service (S3)
 
+# Java
+
+# Maven
+
