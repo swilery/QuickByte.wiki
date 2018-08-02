@@ -93,6 +93,10 @@ Change the port number of **Tomcat** so it will not conflict with **Jenkins**:
 2. At line 69, change **8080** to **8085**.
 3. Save and close **${CATALINA_HOME}/conf/server.xml**.
 
+To start **Tomcat:**
+
+`sh ${CATALINA_HOME}/bin/startup.sh &`
+
 ## git
 
 For the version control system, inside your **EC2**:
