@@ -182,6 +182,18 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 
 23.1. **WAR/EAR files** _**/*.war_.
 
+23.2. **Context path** _your/project/root_.
+
+23.3. Under **Containers**:
+
+23.3.1. Click **Add Container** and choose **Tomcat 8.x**.
+
+23.3.2. **Add** _mscript_ **Credentials**.
+
+23.3.3. **Tomcat URL** _http://127.0.0.1:8085_.
+
+23.4. Check all **Slack Notifications**.
+
 # Relational Data Store (RDS)
 mvn install
 
