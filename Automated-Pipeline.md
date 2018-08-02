@@ -117,7 +117,13 @@ For the runtime environment, inside your **EC2**:
 
 For the automation server, inside your ***EC2*:
 
-``
+`wget https://updates.jenkins-ci.org/latest/jenkins.war`
+
+To start **Jenkins**:
+
+`nohup java -jar jenkins.war &`
+
+
 
 # Relational Data Store (RDS)
 mvn install
