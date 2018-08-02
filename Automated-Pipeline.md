@@ -144,7 +144,7 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 14.3. Search for **Jenkins CI**.
 14.4 Click **Add Configuration**.
 14.5. Choose a channel and click **Add Jenkins CI integration**.
-14.6. Copy over the **Base URL** and **Integration Token**.
+14.6. Copy over the **Base URL** and **Integration Token** to **Jenkins Location**. **Channel** _some_name_.
 13. Go to **Jenkin**'s home.
 14. Click **New Item**.
 15. **Enter an item name** _some_name_, click **Maven Project** and **OK**.
