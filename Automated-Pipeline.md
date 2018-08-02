@@ -115,10 +115,10 @@ For the runtime environment, inside your **EC2**:
 
 `sudo yum install -y java-1.8.0-openjdk-devel`
 
+## Jenkins
+
 # Relational Data Store (RDS)
 mvn install
-
-# Jenkins
 
 # Simple Storage Service (S3)
 
