@@ -1,5 +1,3 @@
-Here is where we will document our pipeline setup. Ideally, someone with no DevOps experience can go through this page and successfully maintain our pipeline. 
-
 # Elastic Cloud Compute (EC2)
 
 We have a **t2.micro** virtual machine running on **AWS** that runs our entire production environment. We document its setup here:
