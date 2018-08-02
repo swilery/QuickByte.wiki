@@ -115,6 +115,10 @@ For the runtime environment, inside your **EC2**:
 
 ## Jenkins
 
+For the automation server, inside your ***EC2*:
+
+``
+
 # Relational Data Store (RDS)
 mvn install
 
