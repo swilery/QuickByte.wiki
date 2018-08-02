@@ -48,27 +48,9 @@ For **Windows:**
 
 Now, to actually login to your **EC2**, click _ec2-user@<IPv4_Public_IP_of_ec2_instance>_, **Load**, and **Open**. You can view the IPv4 Public IP under **Instances** and **Description** on **AWS**.
 
-## git
+## Apache Maven
 
-Inside your **EC2**:
-
-`sudo yum update -y`
-
-`sudo yum install -y git`
-
-## Java
-
-Inside your **EC2**:
-
-`sudo yum update -y`
-
-`sudo yum remove -y java`
-
-`sudo yum install -y java-1.8.0-openjdk-devel`
-
-## Maven
-
-Inside your **EC2**:
+For the build automation, inside your **EC2**:
 
 `sudo wget http://repos.fedorapeople.org/repos/dchen/apache-maven/epel-apache-maven.repo -O /etc/yum.repos.d/epel-apache-maven.repo`
 
@@ -78,9 +60,59 @@ Inside your **EC2**:
 
 `sudo yum install -y apache-maven`
 
-# Tomcat
+## Apache Tomcat
+
+For the servlet container, inside your **EC2**:
+
+`wget http://apache.mirrors.ionfish.org/tomcat/tomcat-8/v8.5.32/bin/apache-tomcat-8.5.32.tar.gz`
+
+`tar -zxvf apache-tomcat-8.5.32.tar.gz`
+
+Create an environment variable to your **Tomcat** root directory:
+1. Open **.bash_profile**.
+2. Enter `CATALINA_HOME=/absolute/path/to/tomcat/root/directory/`
+3. Save and close **.bash_profile**.
+4. Run `source .bash_profile`.
+
+Add two manager users:
+1. Open **${CATALINA_HOME}/conf/tomcat-users.xml**.
+2. Right above `</tomcat-users>` add:
+
+`<role rolename="manager-gui"/>`
+
+`<role rolename="manager-script"/>`
+
+`<user username="some_name" password="some_password" roles="manager-gui"/>`
+
+`<user username="some_name" password="some_password" roles="manager-script"/>`
+
+3. Save and close **${CATALINA_HOME}/conf/tomcat-users.xml**.
+
+Change the port number of **Tomcat** so it will not conflict with **Jenkins**:
+1. Open **${CATALINA_HOME}/conf/server.xml**.
+2. At line 69, change **8080** to **8085**.
+3. Save and close **${CATALINA_HOME}/conf/server.xml**.
+
+## git
+
+For the version control system, inside your **EC2**:
+
+`sudo yum update -y`
+
+`sudo yum install -y git`
+
+## Java
+
+For the runtime environment, inside your **EC2**:
+
+`sudo yum update -y`
+
+`sudo yum remove -y java`
+
+`sudo yum install -y java-1.8.0-openjdk-devel`
 
 # Relational Data Store (RDS)
+mvn install
 
 # Jenkins
 
