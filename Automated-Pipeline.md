@@ -9,17 +9,26 @@ We have a **t2.micro** virtual machine running on **AWS** that runs our entire p
 4. **Step 2: Choose an Instance Type:** Keep the default **t2.micro** that is **Free tier eligible**. Click **Next: Configure Instance Details**.
 5. **Step 3: Configure Instance Details:** Keep default settings. Click **Next: Add Storage**.
 6. **Step 4: Add Storage:** Set **Size (GiB)** to **20**. Click **Next: Add Tags**.
-7. **Step 5: Add Tags:** Do nothing. Click **Next: Configure Security Group**.
+* Key author, Value _some_value_
+* Key name, Value _some_value_
+7. **Step 5: Add Tags:** Click **Add Tag** for each of the following:
+Click **Next: Configure Security Group**.
 8. **Step 6: Configure Security Group:** Click **Add Rule** for each of the following: 
 * Type SSH, Port Range 22, Source Custom ::/0
 * Type HTTP, Port Range 80, Source Custom 0.0.0.0/0
 * Type HTTP, Port Range 80, Source Custom ::/0
 * Type Custom TCP Rule, Port Range 8080, Source Custom 0.0.0.0/0
 * Type Custom TCP Rule, Port Range 8080, Source Custom ::/0
-* Type Custom TCP Rule, Port Range 4200, Source Custom 0.0.0.0/0
-* Type Custom TCP Rule, Port Range 4200, Source Custom ::/0
 * Type Custom TCP Rule, Port Range 8085, Source Custom 0.0.0.0/0
 * Type Custom TCP Rule, Port Range 8085, Source Custom ::/0
+
+Allowing ports **8080** and **8085** allows us to access **Jenkin**'s GUI and the **Apache Tomcat** server off of the **EC2**. **0.0.0.0/0** and **::/0** opens up the **EC2** to all IPs which is playing with fire.
+
+Click **Review and Launch**.
+
+9. **Step 7: Review Instance Launch:** Click **Launch**.
+10. **Selecting an existing key pair or create a new key pair:** Select **Create a new key pair** and give it a **Key pair name**. Click **Download Key Pair**. **Note:** This is your only chance to download the key pair, do not pass it up or you will never be able to login to your **t2.micro**. Click **Launch Instances**.
+11. **Launch Status: ** Click **View Instances**.
  
 # Tomcat
 
