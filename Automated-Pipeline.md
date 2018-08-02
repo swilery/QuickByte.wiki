@@ -197,6 +197,15 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 24. Click **Save**.
 
 # Relational Data Store (RDS)
+
+We have an **Oracle 12c** on **AWS**. We document its setup here:
+1. In the **AWS console**, under **All Services** and **Database** select **RDS**.
+2. Click **Instances** and **Create Database**.
+3. Choose **Oracle** and select **Only enable options eligible for RDS Free Usage Tier**. Click **Next**.
+4. Fill in the **Settings** form. Click **Next**
+5. Click **Create database**.
+6. Click **View DB instance details**.
+
 mvn install
 
 # Simple Storage Service (S3)
