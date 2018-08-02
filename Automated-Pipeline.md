@@ -123,7 +123,7 @@ To start **Jenkins**:
 
 `nohup java -jar jenkins.war &`
 
-To access **Jenkins**, browse to **http://localhost:8080/**.
+To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/**. You can view the IPv4 Public IP under **Instances** and **Description** on **AWS**.
 
 1. Paste the contents of **/var/jenkins_home/secrets/initialAdminPassword** into **Administrator password**. Click **Continue**.
 2. Click **Install suggested plugins**.
@@ -131,6 +131,8 @@ To access **Jenkins**, browse to **http://localhost:8080/**.
 4. Click **Restart**.
 5. Login as the first admin.
 6. Click **Manage Jenkins** then **Manage Plugins**.
+7. Click **Available** and **Filter** by **Deploy to container Plugin**, **GitHub Integration Plugin**, **Maven Integration plugin**, and **Slack Notification Plugin**. Click **Install without restart**.
+8. 
 
 # Relational Data Store (RDS)
 mvn install
