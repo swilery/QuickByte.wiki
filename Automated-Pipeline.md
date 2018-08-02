@@ -150,8 +150,14 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 15. **Enter an item name** _some_name_, click **Maven Project** and **OK**.
 16. Click your project name. 
 17. Click **Configure**.
-18. Under **Source Code Management**, paste your **GitHub** repo URL into **Repository URL**, **Add** your **GitHub** username to **Credentials**, and **Branch Specifier** _*/master_.
- 
+18. Under **Source Code Management**:
+18.1. Paste your **GitHub** repo URL into **Repository URL**.
+18.2. **Add GitHub** username to **Credentials**.
+18.3. **Branch Specifier** _*/master_.
+19. Under **Build Triggers**, check **GitHub hook trigger for GITScm polling**.
+20. Under **Build**:
+20.1. **Root POM** pom.xml
+20.2. **Goals and options** clean package  
 
 # Relational Data Store (RDS)
 mvn install
