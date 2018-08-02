@@ -34,8 +34,20 @@ Now, to actually login to your **EC2**:
 
 `ssh -i <key_pair>.pem ec2-user@<IPv4_Public_IP_of_ec2_instance>` 
 
-You can view the IPv4 Public IP under **Instances** and **Description**.
- 
+You can view the IPv4 Public IP under **Instances** and **Description** on **AWS**. **Note:** You may have to change the permissions of your key pair to be read only and restart your personal machine.
+
+For **Windows:** 
+1. Launch **PuTTygen**.
+2. Under **file -> Load private key** choose your key pair. Click **Generate**.
+3. Go to town with your mouse. Click **Save private key**.
+4. Launch **PuTTy**.
+5. Under **Connection -> SSH** click **auth**.
+6. Click **Browse** and select your private key.
+7. Click **Session**.
+8. In **Saved Sessions**, enter _ec2-user@<IPv4_Public_IP_of_ec2_instance>_. Click **Save**.
+
+Now, to actually login to your **EC2**, click _ec2-user@<IPv4_Public_IP_of_ec2_instance>_, **Load**, and **Open**. You can view the IPv4 Public IP under **Instances** and **Description** on **AWS**.
+
 # Tomcat
 
 # Relational Data Store (RDS)
