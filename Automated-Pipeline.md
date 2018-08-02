@@ -130,9 +130,14 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 3. Fill in the form for creating the first admin. Click **Save and Finish**.
 4. Click **Restart**.
 5. Login as the first admin.
-6. Click **Manage Jenkins** then **Manage Plugins**.
-7. Click **Available** and **Filter** by **Deploy to container Plugin**, **GitHub Integration Plugin**, **Maven Integration plugin**, and **Slack Notification Plugin**. Click **Install without restart**.
-8. 
+6. Click **Manage Jenkins**
+7. Click **Manage Plugins**.
+8. Click **Available** and **Filter** by **Deploy to container Plugin**, **GitHub Integration Plugin**, **Maven Integration plugin**, and **Slack Notification Plugin**. Click **Install without restart**.
+9. Click **Manage Jenkins**.
+10. Click **Global Tool Configuration**.
+11. Under **Git**, click **Add Git**. Name _some_name_, Path to Git executable _git_.
+12. Click **Save**.
+ 
 
 # Relational Data Store (RDS)
 mvn install
