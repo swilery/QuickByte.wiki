@@ -148,8 +148,9 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 13. Go to **Jenkin**'s home.
 14. Click **New Item**.
 15. **Enter an item name** _some_name_, click **Maven Project** and **OK**.
-16. Click your project name and click **Configure**.
-17. 
+16. Click your project name. 
+17. Click **Configure**.
+18. Under **Source Code Management**, paste your **GitHub** repo URL into **Repository URL**, **Add** your **GitHub** username to **Credentials**, and **Branch Specifier** _*/master_.
  
 
 # Relational Data Store (RDS)
