@@ -130,7 +130,7 @@ To access **Jenkins**, browse to **http://localhost:8080/**.
 3. Fill in the form for creating the first admin. Click **Save and Finish**.
 4. Click **Restart**.
 5. Login as the first admin.
-6. 
+6. Click **Manage Jenkins** then **Manage Plugins**.
 
 # Relational Data Store (RDS)
 mvn install
