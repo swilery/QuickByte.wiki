@@ -152,12 +152,15 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 17. Click **Configure**.
 18. Under **Source Code Management**:
 18.1. Paste your **GitHub** repo URL into **Repository URL**.
+18.2. On **GitHub**:
+18.2.1. Click **Settings**.
+18.2.2. Click **Integrations & services** and **Add service**, choose **Jenkins (GitHub plugin)**
 18.2. **Add GitHub** username to **Credentials**.
 18.3. **Branch Specifier** _*/master_.
 19. Under **Build Triggers**, check **GitHub hook trigger for GITScm polling**.
 20. Under **Build**:
-20.1. **Root POM** pom.xml
-20.2. **Goals and options** clean package  
+20.1. **Root POM** _pom.xml_
+20.2. **Goals and options** _clean package_  
 
 # Relational Data Store (RDS)
 mvn install
