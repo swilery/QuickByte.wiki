@@ -28,7 +28,13 @@ Click **Review and Launch**.
 
 9. **Step 7: Review Instance Launch:** Click **Launch**.
 10. **Selecting an existing key pair or create a new key pair:** Select **Create a new key pair** and give it a **Key pair name**. Click **Download Key Pair**. **Note:** This is your only chance to download the key pair, do not pass it up or you will never be able to login to your **t2.micro**. Click **Launch Instances**.
-11. **Launch Status: ** Click **View Instances**.
+11. **Launch Status:** Click **View Instances**.
+
+Now, to actually login to your **EC2**:
+
+`ssh -i <key_pair>.pem ec2-user@<IPv4_Public_IP_of_ec2_instance>` 
+
+You can view the IPv4 Public IP under **Instances** and **Description**.
  
 # Tomcat
 
