@@ -48,6 +48,36 @@ For **Windows:**
 
 Now, to actually login to your **EC2**, click _ec2-user@<IPv4_Public_IP_of_ec2_instance>_, **Load**, and **Open**. You can view the IPv4 Public IP under **Instances** and **Description** on **AWS**.
 
+## git
+
+Inside your **EC2**:
+
+`sudo yum update -y`
+
+`sudo yum install -y git`
+
+## Java
+
+Inside your **EC2**:
+
+`sudo yum update -y`
+
+`sudo yum remove -y java`
+
+`sudo yum install -y java-1.8.0-openjdk-devel`
+
+## Maven
+
+Inside your **EC2**:
+
+`sudo wget http://repos.fedorapeople.org/repos/dchen/apache-maven/epel-apache-maven.repo -O /etc/yum.repos.d/epel-apache-maven.repo`
+
+`sudo sed -i s/\$releasever/6/g /etc/yum.repos.d/epel-apache-maven.repo`
+
+`sudo yum update -y`
+
+`sudo yum install -y apache-maven`
+
 # Tomcat
 
 # Relational Data Store (RDS)
@@ -55,10 +85,6 @@ Now, to actually login to your **EC2**, click _ec2-user@<IPv4_Public_IP_of_ec2_i
 # Jenkins
 
 # Simple Storage Service (S3)
-
-# Java
-
-# Maven
 
 # Angular
 swap
