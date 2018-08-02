@@ -194,6 +194,8 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 
 23.4. Check all **Slack Notifications**.
 
+24. Click *Save*.
+
 # Relational Data Store (RDS)
 mvn install
 
