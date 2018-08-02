@@ -160,7 +160,9 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 19. Under **Build Triggers**, check **GitHub hook trigger for GITScm polling**.
 20. Under **Build**:
 20.1. **Root POM** _pom.xml_
-20.2. **Goals and options** _clean package_  
+20.2. **Goals and options** _clean package_.
+21. Under **Post-build Actions**:
+21.1. **WAR/EAR files** _**/*.war_.
 
 # Relational Data Store (RDS)
 mvn install
