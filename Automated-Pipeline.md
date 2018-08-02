@@ -137,6 +137,11 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 10. Click **Global Tool Configuration**.
 11. Under **Git**, click **Add Git**. Name _some_name_, Path to Git executable _git_.
 12. Click **Save**.
+13. Go to **Jenkin**'s home.
+14. Click **New Item**.
+15. *Enter an item name* _some_name_, click **Maven Project** and **OK**.
+16. Click your project name and click **Configure**.
+17. 
  
 
 # Relational Data Store (RDS)
