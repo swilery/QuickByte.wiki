@@ -123,7 +123,14 @@ To start **Jenkins**:
 
 `nohup java -jar jenkins.war &`
 
+To access **Jenkins**, browse to **http://localhost:8080/**.
 
+1. Paste the contents of **/var/jenkins_home/secrets/initialAdminPassword** into **Administrator password**. Click **Continue**.
+2. Click **Install suggested plugins**.
+3. Fill in the form for creating the first admin. Click **Save and Finish**.
+4. Click **Restart**.
+5. Login as the first admin.
+6. 
 
 # Relational Data Store (RDS)
 mvn install
