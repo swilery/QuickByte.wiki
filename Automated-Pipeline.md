@@ -139,30 +139,38 @@ To access **Jenkins**, browse to **http://<IPv4_Public_IP_of_ec2_instance>:8080/
 12. Click **Save**.
 13. Click **Manage Jenkins**.
 14. Click **Configure System**.
+
 14.1. Browse to **Slack**.
 14.2. Append **apps** after **slack.com/**.
 14.3. Search for **Jenkins CI**.
 14.4 Click **Add Configuration**.
 14.5. Choose a channel and click **Add Jenkins CI integration**.
 14.6. Copy over the **Base URL** and **Integration Token** to **Jenkins Location**. **Channel** _some_name_.
-13. Go to **Jenkin**'s home.
-14. Click **New Item**.
-15. **Enter an item name** _some_name_, click **Maven Project** and **OK**.
-16. Click your project name. 
-17. Click **Configure**.
-18. Under **Source Code Management**:
-18.1. Paste your **GitHub** repo URL into **Repository URL**.
-18.2. On **GitHub**:
-18.2.1. Click **Settings**.
-18.2.2. Click **Integrations & services** and **Add service**, choose **Jenkins (GitHub plugin)**
-18.2. **Add GitHub** username to **Credentials**.
-18.3. **Branch Specifier** _*/master_.
-19. Under **Build Triggers**, check **GitHub hook trigger for GITScm polling**.
-20. Under **Build**:
-20.1. **Root POM** _pom.xml_
-20.2. **Goals and options** _clean package_.
-21. Under **Post-build Actions**:
-21.1. **WAR/EAR files** _**/*.war_.
+
+15. Go to **Jenkin**'s home.
+16. Click **New Item**.
+17. **Enter an item name** _some_name_, click **Maven Project** and **OK**.
+18. Click your project name. 
+19. Click **Configure**.
+20. Under **Source Code Management**:
+
+20.1. Paste your **GitHub** repo URL into **Repository URL**.
+20.2. On **GitHub**:
+
+20.2.1. Click **Settings**.
+20.2.2. Click **Integrations & services** and **Add service**, choose **Jenkins (GitHub plugin)**.
+
+20.2. **Add GitHub** username to **Credentials**.
+20.3. **Branch Specifier** _*/master_.
+
+21. Under **Build Triggers**, check **GitHub hook trigger for GITScm polling**.
+22. Under **Build**:
+
+22.1. **Root POM** _pom.xml_
+22.2. **Goals and options** _clean package_.
+
+23. Under **Post-build Actions**:
+23.1. **WAR/EAR files** _**/*.war_.
 
 # Relational Data Store (RDS)
 mvn install
