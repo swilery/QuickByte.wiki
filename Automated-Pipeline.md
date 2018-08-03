@@ -226,7 +226,7 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 
 # Angular
 
-Change line 7 of **package.json** from `"build": "ng build` to `"build": "ng build --build-optimizer --prod",`.
+Change line 7 of **package.json** from `"build": "ng build` to `"build": "ng build --build-optimizer --prod"`.
 
 Add the following to **pom.xml**:
 
