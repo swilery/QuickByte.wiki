@@ -115,7 +115,7 @@ For the runtime environment, inside your **EC2**:
 
 ## Jenkins
 
-For the automation server, inside your ***EC2*:
+For the automation server, inside your **EC2**:
 
 `wget https://updates.jenkins-ci.org/latest/jenkins.war`
 
