@@ -255,7 +255,9 @@ Change line 7 of **package.json** from `"build": "ng build` to `"build": "ng bui
 Add the following to **app.module.ts:**
 
 `import { APP_BASE_HREF } from '@angular/common';`
+
 `import { LocationStrategy, HashLocationStrategy } from '@angular/common';`
+
 
 `providers: [{provide: APP_BASE_HREF, useValue : ''}, { provide: LocationStrategy, useClass: HashLocationStrategy }]`
 
