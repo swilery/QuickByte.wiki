@@ -320,3 +320,6 @@ Add the following to **pom.xml**:
 		<artifactId>maven-surefire-plugin</artifactId>
 		<version>2.20.1</version>
 	</plugin>
+
+
+These **Maven** plugin allows it to automatically run all tests in **src/test/java**.  
