@@ -222,6 +222,7 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 7. Click **Permissions**
 8. Under **Public Access**, select **Everyone**.
 9. Check **List objects** and **Write objects**. Click **Save**.
+10. REMEMBER THERE ARE KEYS!
 
 # Angular
 
