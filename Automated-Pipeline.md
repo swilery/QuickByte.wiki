@@ -333,7 +333,7 @@ The above configuration came from consulting the following resources:
 
 These **Maven** plugins allow it to automatically download **Node.js** and **npm**, install all **Angular** libraries, build the **Angular** distribution, and copies it into **webapps**.
 
-**Note**: A **t2.micro** does not have enough virtual memory to support an **Angular** build. This can be resolved by allocated more swap space:
+**Note**: A **t2.micro** does not have enough virtual memory to support an **Angular** build. This can be resolved by allocating more swap space:
 1.   
 
 # Tests
