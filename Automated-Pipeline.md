@@ -219,6 +219,9 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 4. Click **Next**.
 5. Click **Next**.
 6. Click **Create Bucket**.
+7. Click **Permissions**
+8. Under **Public Access**, select **Everyone**.
+9. Check **List objects** and **Write objects**. Click **Save**.
 
 # Angular
 swap
