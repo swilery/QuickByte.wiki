@@ -303,4 +303,4 @@ Add the following to **pom.xml**:
 
 The above configuration came from consulting the following resources:
 * http://csetutorials.com/deploy-angular-2-maven-webapp-on-tomcat.html
-*  
+* https://stackoverflow.com/questions/45915379/how-to-setup-angular-4-inside-a-maven-based-java-war-project 
