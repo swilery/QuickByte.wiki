@@ -356,6 +356,8 @@ These **Maven** plugins allow it to automatically download **Node.js** and **npm
 8. `exit` --Logout of the root user.
 9. `free -m` --Swap should no longer be 0.
 
+For more information, please consult: https://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/
+
 # Tests
 
 Add the following to **pom.xml**:
