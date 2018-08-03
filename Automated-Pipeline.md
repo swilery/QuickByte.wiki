@@ -322,4 +322,4 @@ Add the following to **pom.xml**:
 	</plugin>
 
 
-These **Maven** plugin allows it to automatically run all tests in **src/test/java**.  
+This **Maven** plugin allows it to automatically run all tests in **src/test/java**.  
