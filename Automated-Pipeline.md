@@ -205,8 +205,10 @@ We have an **Oracle 12c** on **AWS**. We document its setup here:
 4. Fill in the **Settings** form. Click **Next**
 5. Click **Create database**.
 6. Click **View DB instance details**.
+7. Get **ojdbc.jar** on **EC2**.
+8. Run `mvn install:install-file -Dfile=<path/to/ojdbc7.jar> -DgroupId=com.oracle -DartifactId=ojdbc7 -Dversion=12.1.0 -Dpackaging=jar`.
 
-mvn install
+We have environment variables for **RDS** access.
 
 # Simple Storage Service (S3)
 
