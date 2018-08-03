@@ -212,5 +212,13 @@ We have environment variables for **RDS** access.
 
 # Simple Storage Service (S3)
 
+We have an *s3* on *AWS* for storing our files. We document its setup here:
+1. In the **AWS console**, under **All Services** and **Storage** select **S3**.
+2. Click **Create Bucket**.
+3. **Bucket name** _some_name_. Click **Next**.
+4. Click **Next**.
+5. Click **Next**.
+6. Click **Create Bucket**.
+
 # Angular
 swap
