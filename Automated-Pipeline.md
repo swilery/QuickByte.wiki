@@ -311,3 +311,12 @@ The above configuration came from consulting the following resources:
 * https://stackoverflow.com/questions/45915379/how-to-setup-angular-4-inside-a-maven-based-java-war-project 
 
 These **Maven** plugins allows it to automatically download **Node.js** and **npm**, install all **Angular** libraries, build the **Angular** distribution, and copies it into **webapps**.  
+
+# Tests
+
+Add the following to **pom.xml**:
+
+	<plugin>
+		<artifactId>maven-surefire-plugin</artifactId>
+		<version>2.20.1</version>
+	</plugin>
