@@ -261,6 +261,8 @@ Add the following to **app.module.ts:**
 
 `providers: [{provide: APP_BASE_HREF, useValue : ''}, { provide: LocationStrategy, useClass: HashLocationStrategy }]`
 
+**HashLocationStrategy** and **LocationStrategy** prevents conflicts in URLs between Angular and the servlets.
+
 Add the following to **pom.xml**:
 
 	<plugin>
