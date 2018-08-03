@@ -346,7 +346,7 @@ These **Maven** plugins allow it to automatically download **Node.js** and **npm
 
 **Note**: A **t2.micro** does not have enough virtual memory to support an **Angular** build. This can be resolved by allocating 1GB of swap space:
 
-0. `free -m` --By default, Swap is not activated so this should show a swap of 0.
+0. `free -m` --By default, Swap is not activated so this should show a Swap of 0.
 1. `su -` --Login as the root user. You now have a lot of power, please be careful.
 2. `dd if=/dev/zero of=/swapfilename bs=1024 count=1048576` --Read from **/dev/zero** and write to **/swapfilename** 1GB. 
 3. `chown root:root /swapfilename` --Make the root user the owner of **/swapfilename**.
