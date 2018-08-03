@@ -362,10 +362,7 @@ Add the following to **pom.xml**:
 							</resources>
 
 						</configuration>
-
 					</execution>
-
 				</executions>
-
 			</plugin>`
 swap
