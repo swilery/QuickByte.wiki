@@ -248,7 +248,7 @@ Add the following to **pom.xml**:
 					<npmVersion>5.6.0</npmVersion>
 				</configuration>
 			</execution>
-			<!-- It will execute "npm install" inside "/Angular" directory. -->
+			<!-- This will execute "npm install" inside "/Angular" directory. -->
 			<execution>
 				<id>npm install</id>
 				<goals>
@@ -258,8 +258,8 @@ Add the following to **pom.xml**:
 					<arguments>install</arguments>
 				</configuration>
 			</execution>
-			<!-- It will execute "npm build" inside "/Angular" directory to clean 
-				 and create "/dist" directory. -->
+			<!-- This will execute "npm build" inside "/Angular" directory to clean 
+			     and create "/dist" directory. -->
 			<execution>
 				<id>npm build</id>
 				<goals>
@@ -272,7 +272,7 @@ Add the following to **pom.xml**:
 		</executions>
 	</plugin>
 	<!-- Plugin to copy the content of "/Angular/dist/" directory to output 
-		 directory "/target/QuickByte-1.0/" -->
+	     directory "/target/QuickByte-1.0/" -->
 	<plugin>
 		<groupId>org.apache.maven.plugins</groupId>
 		<artifactId>maven-resources-plugin</artifactId>
@@ -301,4 +301,4 @@ Add the following to **pom.xml**:
 		</executions>
 	</plugin>
 
-swap
+The above configuration was tkan from 
