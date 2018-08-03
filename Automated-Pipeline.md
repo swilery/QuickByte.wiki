@@ -228,15 +228,15 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 
 Add the following to **pom.xml**:
 
-<plugin>
-	<groupId>com.github.eirslett</groupId>
-	<artifactId>frontend-maven-plugin</artifactId>
-	<version>1.0</version>
-	<configuration>
-		<workingDirectory>Angular</workingDirectory>
-		<installDirectory>node_modules</installDirectory>
-	</configuration>
-	<executions>
+ <plugin>
+	 <groupId>com.github.eirslett</groupId>
+	 <artifactId>frontend-maven-plugin</artifactId>
+	 <version>1.0</version>
+	 <configuration>
+		 <workingDirectory>Angular</workingDirectory>
+		 <installDirectory>node_modules</installDirectory>
+	 </configuration>
+	 <executions>
 		<!-- This will install nodejs and npm. -->
 		<execution>
 			<id>install node and npm</id>
