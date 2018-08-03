@@ -227,7 +227,7 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 
 Add the following to **pom.xml**:
 
-`<plugin>`
+                       `<plugin>`
 
 				`<groupId>com.github.eirslett</groupId>`
 
