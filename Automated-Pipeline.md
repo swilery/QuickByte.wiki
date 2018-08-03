@@ -331,7 +331,10 @@ The above configuration came from consulting the following resources:
 * http://csetutorials.com/deploy-angular-2-maven-webapp-on-tomcat.html
 * https://stackoverflow.com/questions/45915379/how-to-setup-angular-4-inside-a-maven-based-java-war-project 
 
-These **Maven** plugins allow it to automatically download **Node.js** and **npm**, install all **Angular** libraries, build the **Angular** distribution, and copies it into **webapps**.  
+These **Maven** plugins allow it to automatically download **Node.js** and **npm**, install all **Angular** libraries, build the **Angular** distribution, and copies it into **webapps**.
+
+**Note**: A **t2.micro** does not have enough virtual memory to support an **Angular** build. This can be resolved by allocated more swap space:
+1.   
 
 # Tests
 
