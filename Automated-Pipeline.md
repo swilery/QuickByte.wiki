@@ -224,8 +224,8 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 9. Check **List objects** and **Write objects**. Click **Save**.
 10. Browse to https://console.aws.amazon.com/iam/home?#/security_credential.
 11. Click **Continue to Security Credentials**
-12. Select **Access keys (access key ID and secret access key)** and click **Create New Access Key**. **Note:** This is your only chance to download the access keys.
-13. Click **Download Key File** 
+12. Select **Access keys (access key ID and secret access key)** and click **Create New Access Key**.
+13. Click **Download Key File**. **Note:** This is your only chance to download the access keys.
 
 # Angular
 
