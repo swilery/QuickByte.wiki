@@ -227,6 +227,27 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 12. Select **Access keys (access key ID and secret access key)** and click **Create New Access Key**.
 13. Click **Download Key File**. **Note:** This is your only chance to download the access keys.
 
+Add the following to **pom.xml**:
+
+	<dependency>
+		<groupId>com.amazonaws</groupId>
+		<artifactId>aws-java-sdk</artifactId>
+		<version>1.11.327</version>
+	</dependency>
+	<dependency>
+		<groupId>commons-io</groupId>
+		<artifactId>commons-io</artifactId>
+		<version>2.6</version>
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/commons-fileupload/commons-fileupload -->
+	<dependency>
+		<groupId>commons-fileupload</groupId>
+		<artifactId>commons-fileupload</artifactId>
+		<version>1.3</version>
+	</dependency>
+
+These **Maven** dependencies allow our servlets to read and write files to our **s3** bucket.
+
 # Angular
 
 Change line 7 of **package.json** from `"build": "ng build` to `"build": "ng build --build-optimizer --prod"`.
@@ -310,7 +331,7 @@ The above configuration came from consulting the following resources:
 * http://csetutorials.com/deploy-angular-2-maven-webapp-on-tomcat.html
 * https://stackoverflow.com/questions/45915379/how-to-setup-angular-4-inside-a-maven-based-java-war-project 
 
-These **Maven** plugins allows it to automatically download **Node.js** and **npm**, install all **Angular** libraries, build the **Angular** distribution, and copies it into **webapps**.  
+These **Maven** plugins allow it to automatically download **Node.js** and **npm**, install all **Angular** libraries, build the **Angular** distribution, and copies it into **webapps**.  
 
 # Tests
 
