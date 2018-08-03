@@ -353,7 +353,7 @@ These **Maven** plugins allow it to automatically download **Node.js** and **npm
 4. `chmod 0600 /swapfilename` --Change the file permissions so that only the root user can read and write to it.
 5. `mkswap /swapfilename` --Turn the file into a swap area.
 6. `swapon /swapfilename` --Activate the swap area.
-8. `exit` --Logout as the root user. 
+8. `exit` --Logout of the root user.
 9. `free -m` --Swap should no longer be 0.
 
 # Tests
