@@ -301,4 +301,6 @@ Add the following to **pom.xml**:
 		</executions>
 	</plugin>
 
-The above configuration was tkan from 
+The above configuration came from consulting the following resources:
+* http://csetutorials.com/deploy-angular-2-maven-webapp-on-tomcat.html
+*  
