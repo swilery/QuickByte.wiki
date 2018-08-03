@@ -227,145 +227,145 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 
 Add the following to **pom.xml**:
 
-                       `<plugin>`
+                       `<plugin>
 
-				`<groupId>com.github.eirslett</groupId>`
+				<groupId>com.github.eirslett</groupId>
 
-				`<artifactId>frontend-maven-plugin</artifactId>`
+				<artifactId>frontend-maven-plugin</artifactId>
 
-				`<version>1.0</version>`
+				<version>1.0</version>
 
-				`<configuration>`
+				<configuration>
 
-					`<workingDirectory>Angular</workingDirectory>`
+					<workingDirectory>Angular</workingDirectory>
 
-					`<installDirectory>node_modules</installDirectory>`
+					<installDirectory>node_modules</installDirectory>
 
-				`</configuration>`
+				</configuration>
 
-				`<executions>`
+				<executions>
 
-					`<!-- This will install nodejs and npm. -->`
+					<!-- This will install nodejs and npm. -->
 
-					`<execution>`
+					<execution>
 
-						`<id>install node and npm</id>`
+						<id>install node and npm</id>
 
-						`<goals>`
+						<goals>
 
-							`<goal>install-node-and-npm</goal>`
+							<goal>install-node-and-npm</goal>
 
-						`</goals>`
+						</goals>
 
-						`<configuration>`
+						<configuration>
 
-							`<nodeVersion>v8.11.3</nodeVersion>`
+							<nodeVersion>v8.11.3</nodeVersion>
 
-							`<npmVersion>5.6.0</npmVersion>`
+							<npmVersion>5.6.0</npmVersion>
 
-						`</configuration>`
+						</configuration>
 
-					`</execution>`
+					</execution>
 
-					`<!-- It will execute "npm install" inside "/Angular" directory. -->`
+					<!-- It will execute "npm install" inside "/Angular" directory. -->
 
-					`<execution>`
+					<execution>
 
-						`<id>npm install</id>`
+						<id>npm install</id>
 
-						`<goals>`
+						<goals>
 
-							`<goal>npm</goal>`
+							<goal>npm</goal>
 
-						`</goals>`
+						</goals>
 
-						`<configuration>`
+						<configuration>
 
-							`<arguments>install</arguments>`
+							<arguments>install</arguments>
 
-						`</configuration>`
+						</configuration>
 
-					`</execution>`
+					</execution>
 
-					`<!-- It will execute "npm build" inside "/Angular" directory to clean 
-						and create "/dist" directory. -->`
+					<!-- It will execute "npm build" inside "/Angular" directory to clean 
+						and create "/dist" directory. -->
 
-					`<execution>`
+					<execution>
 
-						`<id>npm build</id>`
+						<id>npm build</id>
 
-						`<goals>`
+						<goals>
 
-							`<goal>npm</goal>`
+							<goal>npm</goal>
 
-						`</goals>`
+						</goals>
 
-						`<configuration>`
+						<configuration>
 
-							`<arguments>run build</arguments>`
+							<arguments>run build</arguments>
 
-						`</configuration>`
+						</configuration>
 
-					`</execution>`
+					</execution>
 
-				`</executions>`
+				</executions>
 
-			`</plugin>`
+			</plugin>
 
-			`<!-- Plugin to copy the content of "/Angular/dist/" directory to output 
-				directory "/target/QuickByte-1.0/" -->`
+			<!-- Plugin to copy the content of "/Angular/dist/" directory to output 
+				directory "/target/QuickByte-1.0/" -->
 
-			`<plugin>`
+			<plugin>
 
-				`<groupId>org.apache.maven.plugins</groupId>`
+				<groupId>org.apache.maven.plugins</groupId>
 
-				`<artifactId>maven-resources-plugin</artifactId>`
+				<artifactId>maven-resources-plugin</artifactId>
 
-				`<version>2.4.2</version>`
+				<version>2.4.2</version>
 
-				`<executions>`
+				<executions>
 
-					`<execution>`
+					<execution>
 
-						`<id>default-copy-resources</id>`
+						<id>default-copy-resources</id>
 
-						`<phase>process-resources</phase>`
+						<phase>process-resources</phase>
 
-						`<goals>`
+						<goals>
 
-							`<goal>copy-resources</goal>`
+							<goal>copy-resources</goal>
 
-						`</goals>`
+						</goals>
 
-						`<configuration>`
+						<configuration>
 
-							`<overwrite>true</overwrite>`
+							<overwrite>true</overwrite>
 
-							`<outputDirectory>`
+							<outputDirectory>
 
-								`${project.build.directory}/${project.artifactId}-${project.version}/`
+								${project.build.directory}/${project.artifactId}-${project.version}/
 
-							`</outputDirectory>`
+							</outputDirectory>
 
-							`<resources>`
+							<resources>
 
-								`<resource>`
+								<resource>
 
-									`<directory>`
+									<directory>
 
-										`${project.basedir}/Angular/dist`
+										${project.basedir}/Angular/dist
 
-									`</directory>`
+									</directory>
 
-								`</resource>`
+								</resource>
 
-							`</resources>`
+							</resources>
 
-						`</configuration>`
+						</configuration>
 
-					`</execution>`
+					</execution>
 
-				`</executions>`
+				</executions>
 
-			`</plugin>`
+			</plugin>`
 swap
