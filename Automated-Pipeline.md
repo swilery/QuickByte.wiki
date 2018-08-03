@@ -345,14 +345,16 @@ The above configuration came from consulting the following resources:
 These **Maven** plugins allow it to automatically download **Node.js** and **npm**, install all **Angular** libraries, build the **Angular** distribution, and copies it into **webapps**.
 
 **Note**: A **t2.micro** does not have enough virtual memory to support an **Angular** build. This can be resolved by allocating 1GB of swap space:
-1. su -
-2. dd if=/dev/zero of=/swapfilename bs=1024 count=1048576
-3. chown root:root /swapfilename
-4. chmod 0600 /swapfilename
-5. mkswap /swapfilename
-6. swapon /swapfilename
+0. `free -m`
+1. `su -`
+2. `dd if=/dev/zero of=/swapfilename bs=1024 count=1048576`
+3. `chown root:root /swapfilename`
+4. `chmod 0600 /swapfilename`
+5. `mkswap /swapfilename`
+6. `swapon /swapfilename`
 7. Append **/swapfilename none swap sw 0 0** to **/etc/fstab**.
-8. exit
+8. `exit`
+9. `free -m`
 
 # Tests
 
