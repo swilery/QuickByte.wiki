@@ -246,7 +246,7 @@ Add the following to **pom.xml**:
 		<version>1.3</version>
 	</dependency>
 
-These **Maven** dependencies allow our servlets to read and write files to our **s3** bucket.
+These **Maven** dependencies allow our servlets to read and write files to our **S3** bucket.
 
 # Angular
 
