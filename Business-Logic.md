@@ -2,9 +2,7 @@ Here is where we will document our services, servlets, and other features writte
 
 # Security
 
-Credit card numbers and passwords are hashed using standard methodologies. All of this logic is encapsulated within the **KDF** class. **KDF** is an acronym for **Key Derivation Function**, which are functions that generate pseudorandom keys for encryption purposes. For our purposes, the generated key will be the encrypted password. 
-
-Standard practice for protecting passwords involves hashing the password with a **salt**. A **salt** is nothing more than a random string that serves the purpose of producing different keys for different users using the same password. Both the password and the **salt** are fed to the **key derivation function** to produce a hashed result.
+Credit card numbers and passwords are hashed using standard methodologies. All of this logic is encapsulated within the **KDF** class. **KDF** is an acronym for **Key Derivation Function**, which are functions that generate pseudorandom keys for encryption purposes. For our purposes, the generated key will be the encrypted password. Standard practice for protecting passwords involves hashing the password with a **salt**. A **salt** is nothing more than a random string that serves the purpose of producing different keys for different users using the same password. Both the password and the **salt** are fed to the **key derivation function** to produce a hashed result.
 
 A random **salt** is generated for each registered user and the **salt** is stored with the key in our **Relational Data Store (RDS)** running **Oracle 12c**. Subsequently, when a user attempts to login, his or her password attempt is re-hashed with that same **salt**. The resulting key is compared with the one stored in the database for verification. 
 
