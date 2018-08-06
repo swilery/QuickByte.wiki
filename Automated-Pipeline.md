@@ -227,6 +227,12 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 12. Select **Access keys (access key ID and secret access key)** and click **Create New Access Key**.
 13. Click **Download Key File**. **Note:** This is your only chance to download the access keys.
 
+Add the following to **.bash_profile**:
+
+	export AWS_ACCESS_KEY_ID=_AWSAccsKeyId_
+	export AWS_SECRET_ACESS_KEY=_AWSSecretKey_
+	export AWS_DEFAULT_REGION=_Region_
+
 Add the following to **pom.xml**:
 
 	<dependency>
