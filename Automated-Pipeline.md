@@ -229,9 +229,9 @@ We have an *s3* on *AWS* for storing our files. We document its setup here:
 
 Add the following to **.bash_profile**:
 
-	export AWS_ACCESS_KEY_ID=_AWSAccsKeyId_
-	export AWS_SECRET_ACESS_KEY=_AWSSecretKey_
-	export AWS_DEFAULT_REGION=_Region_
+	`export AWS_ACCESS_KEY_ID=`_AWSAccsKeyId_
+	`export AWS_SECRET_ACESS_KEY=`_AWSSecretKey_
+	`export AWS_DEFAULT_REGION=`_Region_
 
 Add the following to **pom.xml**:
 
